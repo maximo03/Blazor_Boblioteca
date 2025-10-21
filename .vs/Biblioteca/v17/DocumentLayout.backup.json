@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nesto\\source\\repos\\Biblioteca\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DC86B0D4-05F6-4C31-AE2A-3D2BD1840335}|Biblioteca\\Biblioteca.csproj|c:\\users\\nesto\\source\\repos\\biblioteca\\biblioteca\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DC86B0D4-05F6-4C31-AE2A-3D2BD1840335}|Biblioteca\\Biblioteca.csproj|solutionrelative:biblioteca\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC86B0D4-05F6-4C31-AE2A-3D2BD1840335}|Biblioteca\\Biblioteca.csproj|c:\\users\\nesto\\source\\repos\\biblioteca\\biblioteca\\data\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC86B0D4-05F6-4C31-AE2A-3D2BD1840335}|Biblioteca\\Biblioteca.csproj|solutionrelative:biblioteca\\data\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC86B0D4-05F6-4C31-AE2A-3D2BD1840335}|Biblioteca\\Biblioteca.csproj|c:\\users\\nesto\\source\\repos\\biblioteca\\biblioteca\\components\\pages\\estudiantes\\editarestudiante.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DC86B0D4-05F6-4C31-AE2A-3D2BD1840335}|Biblioteca\\Biblioteca.csproj|solutionrelative:biblioteca\\components\\pages\\estudiantes\\editarestudiante.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC86B0D4-05F6-4C31-AE2A-3D2BD1840335}|Biblioteca\\Biblioteca.csproj|c:\\users\\nesto\\source\\repos\\biblioteca\\biblioteca\\components\\pages\\estudiantes\\crearestudiante.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DC86B0D4-05F6-4C31-AE2A-3D2BD1840335}|Biblioteca\\Biblioteca.csproj|solutionrelative:biblioteca\\components\\pages\\estudiantes\\crearestudiante.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC86B0D4-05F6-4C31-AE2A-3D2BD1840335}|Biblioteca\\Biblioteca.csproj|c:\\users\\nesto\\source\\repos\\biblioteca\\biblioteca\\models\\estudiante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC86B0D4-05F6-4C31-AE2A-3D2BD1840335}|Biblioteca\\Biblioteca.csproj|solutionrelative:biblioteca\\models\\estudiante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC86B0D4-05F6-4C31-AE2A-3D2BD1840335}|Biblioteca\\Biblioteca.csproj|c:\\users\\nesto\\source\\repos\\biblioteca\\biblioteca\\services\\irepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC86B0D4-05F6-4C31-AE2A-3D2BD1840335}|Biblioteca\\Biblioteca.csproj|solutionrelative:biblioteca\\services\\irepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC86B0D4-05F6-4C31-AE2A-3D2BD1840335}|Biblioteca\\Biblioteca.csproj|c:\\users\\nesto\\source\\repos\\biblioteca\\biblioteca\\services\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC86B0D4-05F6-4C31-AE2A-3D2BD1840335}|Biblioteca\\Biblioteca.csproj|solutionrelative:biblioteca\\services\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC86B0D4-05F6-4C31-AE2A-3D2BD1840335}|Biblioteca\\Biblioteca.csproj|c:\\users\\nesto\\source\\repos\\biblioteca\\biblioteca\\components\\pages\\estudiantes\\eliminarestudiante.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DC86B0D4-05F6-4C31-AE2A-3D2BD1840335}|Biblioteca\\Biblioteca.csproj|solutionrelative:biblioteca\\components\\pages\\estudiantes\\eliminarestudiante.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC86B0D4-05F6-4C31-AE2A-3D2BD1840335}|Biblioteca\\Biblioteca.csproj|c:\\users\\nesto\\source\\repos\\biblioteca\\biblioteca\\data\\seeddb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC86B0D4-05F6-4C31-AE2A-3D2BD1840335}|Biblioteca\\Biblioteca.csproj|solutionrelative:biblioteca\\data\\seeddb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\nesto\\source\\repos\\Biblioteca\\Biblioteca\\appsettings.json",
+              "RelativeDocumentMoniker": "Biblioteca\\appsettings.json",
+              "ToolTip": "C:\\Users\\nesto\\source\\repos\\Biblioteca\\Biblioteca\\appsettings.json",
+              "RelativeToolTip": "Biblioteca\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-10T16:23:14.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IRepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\nesto\\source\\repos\\Biblioteca\\Biblioteca\\Services\\IRepositorio.cs",
+              "RelativeDocumentMoniker": "Biblioteca\\Services\\IRepositorio.cs",
+              "ToolTip": "C:\\Users\\nesto\\source\\repos\\Biblioteca\\Biblioteca\\Services\\IRepositorio.cs",
+              "RelativeToolTip": "Biblioteca\\Services\\IRepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T16:04:38.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\Users\\nesto\\source\\repos\\Biblioteca\\Biblioteca\\Services\\Repository.cs",
+              "RelativeDocumentMoniker": "Biblioteca\\Services\\Repository.cs",
+              "ToolTip": "C:\\Users\\nesto\\source\\repos\\Biblioteca\\Biblioteca\\Services\\Repository.cs",
+              "RelativeToolTip": "Biblioteca\\Services\\Repository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T16:03:17.222Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EliminarEstudiante.razor",
+              "DocumentMoniker": "C:\\Users\\nesto\\source\\repos\\Biblioteca\\Biblioteca\\Components\\Pages\\Estudiantes\\EliminarEstudiante.razor",
+              "RelativeDocumentMoniker": "Biblioteca\\Components\\Pages\\Estudiantes\\EliminarEstudiante.razor",
+              "ToolTip": "C:\\Users\\nesto\\source\\repos\\Biblioteca\\Biblioteca\\Components\\Pages\\Estudiantes\\EliminarEstudiante.razor",
+              "RelativeToolTip": "Biblioteca\\Components\\Pages\\Estudiantes\\EliminarEstudiante.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-10T16:02:54.349Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EditarEstudiante.razor",
+              "DocumentMoniker": "C:\\Users\\nesto\\source\\repos\\Biblioteca\\Biblioteca\\Components\\Pages\\Estudiantes\\EditarEstudiante.razor",
+              "RelativeDocumentMoniker": "Biblioteca\\Components\\Pages\\Estudiantes\\EditarEstudiante.razor",
+              "ToolTip": "C:\\Users\\nesto\\source\\repos\\Biblioteca\\Biblioteca\\Components\\Pages\\Estudiantes\\EditarEstudiante.razor",
+              "RelativeToolTip": "Biblioteca\\Components\\Pages\\Estudiantes\\EditarEstudiante.razor",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-10T16:01:56.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CrearEstudiante.razor",
+              "DocumentMoniker": "C:\\Users\\nesto\\source\\repos\\Biblioteca\\Biblioteca\\Components\\Pages\\Estudiantes\\CrearEstudiante.razor",
+              "RelativeDocumentMoniker": "Biblioteca\\Components\\Pages\\Estudiantes\\CrearEstudiante.razor",
+              "ToolTip": "C:\\Users\\nesto\\source\\repos\\Biblioteca\\Biblioteca\\Components\\Pages\\Estudiantes\\CrearEstudiante.razor",
+              "RelativeToolTip": "Biblioteca\\Components\\Pages\\Estudiantes\\CrearEstudiante.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-10T16:01:44.407Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DataContext.cs",
+              "DocumentMoniker": "C:\\Users\\nesto\\source\\repos\\Biblioteca\\Biblioteca\\Data\\DataContext.cs",
+              "RelativeDocumentMoniker": "Biblioteca\\Data\\DataContext.cs",
+              "ToolTip": "C:\\Users\\nesto\\source\\repos\\Biblioteca\\Biblioteca\\Data\\DataContext.cs",
+              "RelativeToolTip": "Biblioteca\\Data\\DataContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T16:00:36.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Estudiante.cs",
+              "DocumentMoniker": "C:\\Users\\nesto\\source\\repos\\Biblioteca\\Biblioteca\\Models\\Estudiante.cs",
+              "RelativeDocumentMoniker": "Biblioteca\\Models\\Estudiante.cs",
+              "ToolTip": "C:\\Users\\nesto\\source\\repos\\Biblioteca\\Biblioteca\\Models\\Estudiante.cs",
+              "RelativeToolTip": "Biblioteca\\Models\\Estudiante.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T16:00:29.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SeedDB.cs",
+              "DocumentMoniker": "C:\\Users\\nesto\\source\\repos\\Biblioteca\\Biblioteca\\Data\\SeedDB.cs",
+              "RelativeDocumentMoniker": "Biblioteca\\Data\\SeedDB.cs",
+              "ToolTip": "C:\\Users\\nesto\\source\\repos\\Biblioteca\\Biblioteca\\Data\\SeedDB.cs",
+              "RelativeToolTip": "Biblioteca\\Data\\SeedDB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T18:04:54.376Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+﻿﻿﻿<MudDialog>
+    <DialogContent>
+        <MudForm @ref="form" Model="@prestamo" Class="pa-4">
+            <MudText Typo="Typo.h6">Actualizar Prestamo</MudText>
+            <MudSelect T="int" @bind-Value="prestamo.EstudianteId" Label="Estudiante" Required="true">
+                @if (estudiantes != null)
+                {
+                    @foreach (var estudiante in estudiantes)
+                    {
+                        <MudSelectItem Value="@estudiante.Id">@estudiante.Nombre</MudSelectItem>
+                    }
+                }
+            </MudSelect>
+            <MudSelect T="int" @bind-Value="prestamo.LibroId" Label="Libro" Required="true">
+                @if (libros != null)
+                {
+                    @foreach (var libro in libros)
+                    {
+                        <MudSelectItem Value="@libro.Id">@libro.Titulo</MudSelectItem>
+                    }
+                }
+            </MudSelect>
+            <MudRadioGroup @bind-Value="SelectedOption">
+                <MudRadio Value="@("Pendiente")">Pendiente</MudRadio>
+                <MudRadio Value="@("Devuelto")">Devuelto</MudRadio>
+                <MudRadio Value="@("Vencido")">Vencido</MudRadio>
+            </MudRadioGroup>
+            <MudButton OnClick="@Guardar" Color="Color.Primary">Guardar</MudButton>
+        </MudForm>
+    </DialogContent>
+</MudDialog>
+
+@code {
+    [Parameter] public int PrestamoId { get; set; }
+    private List<Estudiante> estudiantes = [];
+    private List<Libro> libros = [];
+    private Prestamo prestamo = new Prestamo();
+    public string SelectedOption { get; set; } = string.Empty;
+
+    [Inject] private IRepository<Prestamo> Repository { get; set; } = null!;
+    [Inject] private IRepository<Estudiante> repositoryEstudiante { get; set; } = null!;
+    [Inject] private IRepository<Libro> repositoryLibro { get; set; } = null!;
+
+    [Inject] private ISnackbar Snackbar { get; set; } = null!;
+    [Inject] private NavigationManager NavigationManager { get; set; } = null!;
+
+    [CascadingParameter]
+    private IMudDialogInstance MudDialog { get; set; } = null!;
+
+    private MudForm form = null!;
+
+    protected override async Task OnInitializedAsync()
+    {
+        try
+        {
+            estudiantes = (await repositoryEstudiante.GetAllAsync()).ToList();
+            libros = (await repositoryLibro.GetAllAsync()).ToList();
+            prestamo = await Repository.GetByIdAsync(PrestamoId);
+        }
+        catch (Exception ex)
+        {
+            Snackbar.Add("Ocurrió un error al cargar el libro: " + ex.Message, Severity.Error);
+            MudDialog.Cancel();
+        }
+    }
+
+    private async Task Guardar()
+    {
+        await form.Validate();
+        if (form.IsValid)
+        {
+            try
+            {
+                prestamo.Estado = SelectedOption;
+                await Repository.UpdateAsync(prestamo);
+                MudDialog.Close(DialogResult.Ok(prestamo));
+            }
+            catch (Exception ex)
+            {
+                Snackbar.Add("Ocurrió un error al actualizar el prestamo: " + ex.Message, Severity.Error);
+            }
+        }
+    }
+}
